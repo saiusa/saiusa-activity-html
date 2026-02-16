@@ -6,6 +6,111 @@
     <title>About BTS</title>
 </head>
 <body>
-    
+    <div class="square">
+        <header>
+            <div class="logo">
+                <img src="img/logo.png" alt="LogoFont">
+                <img src="img/bts.png" alt="LogoImage">
+            </div>
+        </header>
+        
+        <div class="allbox">
+            <div class="box"><a href="home.html"><button>Home</button></a></div>
+            <div class="box"><a href="about.html"><button>About</button></a></div>
+            <div class="box"><a href="contact.html"><button>Contact</button></a></div>
+        </div>
+    </div>
+
+    <article>
+        <div class="text">
+            <h1>BTS (Bangtan Boys): Facts</h1>
+            <br><br>
+            <div class="info">
+                <p>BTS (방탄소년단) is a South Korean boy group that consists of 7 members: <strong>RM, Jin, Suga, J-Hope, Jimin, V and Jungkook</strong>. They are under Big Hit Music (part of HYBE Labels). BTS debuted on June 13, 2013 with the lead single ‘No More Dream‘ on album ‘2 Cool 4 Skool‘. On June 15, 2022 BigHit Music released an announcement stating that BTS would not go on hiatus, but will focus on releasing solo music for a while.</p>
+                    <br><br>
+                <div class="facts">
+                    <ul><strong>BTS Fandom Name: </strong> A.R.M.Y (AdorableRepresentative MC for Youth)</ul>
+                    <ul><strong>BTS Official Light Stick Color:</strong> Astro Silver-Gray</ul>
+                    <ul><strong>BTS Fandom Color:</strong> Purple</ul>
+                </div>
+            </div>
+        </div>
+    </article>
+
 </body>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .square {
+        background-color: #f2f2f2;
+        height: 20vh;
+    }
+
+    .logo img {
+        height: 50px;
+        width: auto;
+    }
+
+    .logo {
+        display: flex;  
+        width: 50px;
+        height: 50px;
+        flex-direction: row;
+        padding-top: 2vh;
+        padding-bottom: 7vh;
+        margin: 0 45%;
+    }
+
+    .allbox {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+
+    .box {
+        margin: 0 100px;
+    }
+
+    button {
+        height: 40px;
+        padding: 5px 32px 5px 32px;
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: rgb(252, 252, 252);
+        border-radius: 5px;
+    }
+
+    .text {
+        margin-top: 10vh;
+        margin-left: 15vh;
+        margin-right: 15vh;
+        margin-bottom: 20vh;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: large;
+    }
+
+    h1 {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 40px;
+    }
+
+    .info {
+        padding: 7vh;
+        font-family: monospace;
+        font-size: 25px;
+        background-color: plum;
+    }
+
+</style>
+
 </html>

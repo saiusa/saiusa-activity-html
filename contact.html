@@ -6,6 +6,71 @@
     <title>Contact Us</title>
 </head>
 <body>
-    
+    <div class="square">
+        <header>
+            <div class="logo">
+                <img src="img/logo.png" alt="LogoFont">
+                <img src="img/bts.png" alt="LogoImage">
+            </div>
+        </header>
+        
+        <div class="allbox">
+            <div class="box"><a href="home.html"><button>Home</button></a></div>
+            <div class="box"><a href="about.html"><button>About</button></a></div>
+            <div class="box"><a href="contact.html"><button>Contact</button></a></div>
+        </div>
+    </div>
 </body>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .square {
+        background-color: #f2f2f2;
+        height: 20vh;
+    }
+
+    .logo img {
+        height: 50px;
+        width: auto;
+    }
+
+    .logo {
+        display: flex;  
+        width: 50px;
+        height: 50px;
+        flex-direction: row;
+        padding-top: 2vh;
+        padding-bottom: 7vh;
+        margin: 0 45%;
+    }
+
+    .allbox {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+
+    .box {
+        margin: 0 100px;
+    }
+
+    button {
+        height: 40px;
+        padding: 5px 32px 5px 32px;
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: rgb(252, 252, 252);
+        border-radius: 5px;
+    }
+</style>
 </html>
