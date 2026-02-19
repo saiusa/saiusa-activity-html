@@ -1,0 +1,98 @@
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .square {
+        background-color: #f2f2f2;
+        height: 20vh;
+    }
+
+    .logo img {
+        height: 50px;
+        width: auto;
+    }
+
+    .logo {
+        display: flex;  
+        width: 50px;
+        height: 50px;
+        flex-direction: row;
+        padding-top: 2vh;
+        padding-bottom: 7vh;
+        margin: 0 45%;
+    }
+
+    .allbox {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        margin-top: 2vh;
+    }
+
+    .box {
+        margin: 0 100px;
+    }
+
+    button {
+        height: 40px;
+        padding: 5px 32px 5px 32px;
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: rgb(252, 252, 252);
+        border-radius: 5px;
+    }
+
+    h1 {
+        text-align: left;
+        margin-left: 15vh;
+        margin-top: 10vh;
+        margin-bottom: 5vh;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+
+    form {
+        margin-left: 15vh;
+        margin-right: 15vh;
+        border-radius: 5px;
+        background-color: #f2f2f2;
+        padding: 40px;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 8px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    } 
+
+    input[type=text], select {
+        width: 100%;
+        padding: 12px;
+        margin: 8px 0;
+        display: inline-block;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+
+    input[type=submit] {
+        width: 100%;
+        background-color: plum;
+        color: white;
+        padding: 14px;
+        margin: 8px 0;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+    input[type=submit]:hover {
+        background-color: rgb(199, 144, 199);
+    }

@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contact.css">
     <title>Contact Us</title>
 </head>
 <body>
@@ -20,57 +21,21 @@
             <div class="box"><a href="contact.html"><button>Contact</button></a></div>
         </div>
     </div>
+
+    <h1>Contact Us</h1>
+
+    <form action="contact.html">
+        <label for="fname">First Name</label>
+        <input type="text" id="fname" name="firstname" placeholder="Enter first name">
+
+        <label for="lname">Last Name</label>
+        <input type="text" id="lname" name="lastname" placeholder="Enter last name">
+
+        <label for="email">Email</label>
+        <input type="text" id="email" name="email" placeholder="Enter email">
+
+        <input type="submit" value="Submit">
+</form>
 </body>
 
-<style>
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-    }
-
-    .square {
-        background-color: #f2f2f2;
-        height: 20vh;
-    }
-
-    .logo img {
-        height: 50px;
-        width: auto;
-    }
-
-    .logo {
-        display: flex;  
-        width: 50px;
-        height: 50px;
-        flex-direction: row;
-        padding-top: 2vh;
-        padding-bottom: 7vh;
-        margin: 0 45%;
-    }
-
-    .allbox {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    }
-
-    .box {
-        margin: 0 100px;
-    }
-
-    button {
-        height: 40px;
-        padding: 5px 32px 5px 32px;
-        background-color: transparent;
-        border: none;
-        cursor: pointer;
-    }
-
-    button:hover {
-        background-color: rgb(252, 252, 252);
-        border-radius: 5px;
-    }
-</style>
 </html>

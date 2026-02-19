@@ -6,7 +6,7 @@
 
 .square {
     background-color: #f2f2f2;
-    height: 120vh;
+    height: 130vh;
 }
 
 .logo img {
@@ -29,6 +29,8 @@
     justify-content: center;
     align-items: center;
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    margin-top: 2vh;
 }
 
 .box {
@@ -50,8 +52,8 @@ button:hover {
 
 
 main {
-    padding: 41vh;
-    margin-top: 5px;
+    padding: 50vh;
+    margin-top: 2vh;
     margin-right: 5vh;
     margin-left: 5vh;
     background-image: url(img/protective\ brothers\ __\ 𝗯𝘁𝘀\ 𝘅\ 𝗹𝗶𝘀𝗮.gif);
