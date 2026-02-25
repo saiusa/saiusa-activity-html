@@ -4,38 +4,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="contact.css">
+    <script src="contact.js" defer></script>
     <title>Contact Us</title>
 </head>
+
 <body>
-    <div class="square">
-        <header>
-            <div class="logo">
-                <img src="img/logo.png" alt="LogoFont">
-                <img src="img/bts.png" alt="LogoImage">
-            </div>
-        </header>
-        
-        <div class="allbox">
-            <div class="box"><a href="home.html"><button>Home</button></a></div>
-            <div class="box"><a href="about.html"><button>About</button></a></div>
-            <div class="box"><a href="contact.html"><button>Contact</button></a></div>
-        </div>
+    <div id="navbar">
+    <script>
+        fetch("navbar.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("navbar").innerHTML = data;
+            });
+    </script>
     </div>
 
-    <h1>Contact Us</h1>
+    <div class="contact-section">
+        <h1>Contact Us</h1>
+        <p class="subtitle">Please feel free to contact us and we<br>will get back to you as soon as we can.</p>
 
-    <form action="contact.html">
-        <label for="fname">First Name</label>
-        <input type="text" id="fname" name="firstname" placeholder="Enter first name">
+        <div class="contact-content">
+            <form action="contact.html">
+                <div class="form-group">
+                    <input type="text" id="fname" name="name" placeholder="Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" name="message" placeholder="Message" rows="1"></textarea>
+                </div>
+                <button type="submit" class="send-btn">Send</button>
+            </form>
 
-        <label for="lname">Last Name</label>
-        <input type="text" id="lname" name="lastname" placeholder="Enter last name">
-
-        <label for="email">Email</label>
-        <input type="text" id="email" name="email" placeholder="Enter email">
-
-        <input type="submit" value="Submit">
-</form>
+            <div class="contact-info">
+                <div class="info-block">
+                    <h3>Visit us</h3>
+                    <p>42 Hangang-daero,<br>Yongsan District,<br>Seoul, South Korea</p>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
+
+<footer>
+    <div class="bt21">
+        <img src="img/bt21 characters.png" alt="BT21">
+    </div>
+</footer>
 
 </html>

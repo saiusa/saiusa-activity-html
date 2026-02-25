@@ -4,26 +4,22 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE-edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>BTS Info</title>
+    <link rel="stylesheet" href="home.css">
+    <title>BTS Portfolio</title>
 </head>
+
 <body>
-    <div class="square">
-        <header>
-            <div class="logo">
-                <img src="img/logo.png" alt="LogoFont">
-                <img src="img/bts.png" alt="LogoImage">
-            </div>
-        </header>
-        
-        <div class="allbox">
-            <div class="box"><a href="home.html"><button>Home</button></a></div>
-            <div class="box"><a href="about.html"><button>About</button></a></div>
-            <div class="box"><a href="contact.html"><button>Contact</button></a></div>
-        </div>
-        
-        <main></main>
+    <div id="navbar">
+    <script>
+        fetch("navbar.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("navbar").innerHTML = data;
+            });
+    </script>
     </div>
+
+    <main></main>
 
     <article>
         <div class="text">
@@ -35,7 +31,7 @@
                 <br>
                 <div class="accounts1">
                     <ul>Instagram: <a href="https://www.instagram.com/bts.bighitofficial/?hl=en">@bts.bighitofficial</a></ul>
-                    <ul>Twitter: <a href="https://twitter.com/BTS_twt">@bts_twt</a></ul>
+                    <ul>X (formerly Twitter): <a href="https://x.com/BTS_twt">@bts_twt</a></ul>
                     <ul>Official website: <a href="https://ibighit.com/bts/eng/">bts.ibighit.com</a></ul>
                     <ul>Official Fan Cafe: <a href="https://cafe.daum.net/BANGTAN">BANGTAN</a></ul>
                     <ul>TikTok: <a href="https://www.tiktok.com/@bts_official_bighit?lang=en">@bts_official_bighit</a></ul>
@@ -48,7 +44,7 @@
 
 <footer>
     <div class="bt21">
-        <img src="img/bt21 characters.webp" alt="BT21">
+        <img src="img/bt21 characters.png" alt="BT21">
     </div>
 </footer>
 

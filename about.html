@@ -6,38 +6,52 @@
     <link rel="stylesheet" href="about.css">
     <title>About BTS</title>
 </head>
+
 <body>
-    <div class="square">
-        <header>
-            <div class="logo">
-                <img src="img/logo.png" alt="LogoFont">
-                <img src="img/bts.png" alt="LogoImage">
-            </div>
-        </header>
-        
-        <div class="allbox">
-            <div class="box"><a href="home.html"><button>Home</button></a></div>
-            <div class="box"><a href="about.html"><button>About</button></a></div>
-            <div class="box"><a href="contact.html"><button>Contact</button></a></div>
-        </div>
+    <div id="navbar">
+    <script>
+        fetch("navbar.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("navbar").innerHTML = data;
+            });
+    </script>
     </div>
 
     <article>
         <div class="text">
             <h1>BTS (Bangtan Boys): Facts</h1>
             <br><br>
+            <p class="p1">
+                BTS, also known as Bangtan Sonyeondan (방탄소년단) or “Beyond the Scene,” is a seven-member South Korean boy group formed by Big Hit Entertainment (now under HYBE Corporation). They officially debuted on June 13, 2013, with the single album 2 Cool 4 Skool and the title track No More Dream.
+                <br><br>The group consists of RM (leader), Jin, Suga, J-Hope, Jimin, V, and Jungkook. Known for their meaningful lyrics, powerful performances, and strong connection with fans, BTS often addresses themes such as youth struggles, self-love, mental health, and personal growth in their music.
+            </p>
+
+            <br><br><br><br><br><br><br><br><br>
+
+            <p class="p2">
+                Over the years, BTS has achieved remarkable global success. They became the first South Korean group to top the Billboard Hot 100 with their hit single Dynamite in 2020. They have also delivered historic speeches at the United Nations, collaborated with international artists, and won numerous awards worldwide.
+                <br><br>Their fandom, called A.R.M.Y (Adorable Representative MC for Youth), has played a significant role in their global influence. BTS is widely recognized not only for their music but also for their positive impact on culture, philanthropy, and the global rise of K-pop.
+            </p>
+            
+            <br><br>
+
             <div class="info">
-                <p>BTS (방탄소년단) is a South Korean boy group that consists of 7 members: <strong>RM, Jin, Suga, J-Hope, Jimin, V and Jungkook</strong>. They are under Big Hit Music (part of HYBE Labels). BTS debuted on June 13, 2013 with the lead single ‘No More Dream‘ on album ‘2 Cool 4 Skool‘. On June 15, 2022 BigHit Music released an announcement stating that BTS would not go on hiatus, but will focus on releasing solo music for a while.</p>
-                    <br><br>
-                <div class="facts">
-                    <ul><strong>BTS Fandom Name: </strong> A.R.M.Y (AdorableRepresentative MC for Youth)</ul>
-                    <ul><strong>BTS Official Light Stick Color:</strong> Astro Silver-Gray</ul>
-                    <ul><strong>BTS Fandom Color:</strong> Purple</ul>
-                </div>
+
+                <ul><strong>BTS Fandom Name: </strong> A.R.M.Y (AdorableRepresentative MC for Youth)</ul>
+                <ul><strong>BTS Official Light Stick Color:</strong> Astro Silver-Gray</ul>
+                <ul><strong>BTS Fandom Color:</strong> Purple</ul>
+                
             </div>
         </div>
     </article>
 
 </body>
+
+<footer>
+    <div class="bt21">
+        <img src="img/bt21 characters.png" alt="BT21">
+    </div>
+</footer>
 
 </html>
